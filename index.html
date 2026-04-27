@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Evento onblur - Mayúsculas</title>
+    <script type="text/javascript">
+        function poneMayusculas() {
+            var nombre = document.getElementById("nombre");
+            var nombre_mayusculas = nombre.value.toLocaleUpperCase();
+            
+
+            nombre.value = nombre_mayusculas;
+        }
+    </script>
+</head>
+<body>
+
+    <h2>Prueba de evento onblur</h2>
+    <form>
+        <label for="nombre">Nombre: </label>
+        <input type="text" id="nombre" name="nombre" onblur="poneMayusculas()">
+        
+        <br><br>
+        
+        <label for="apellido">Apellido: </label>
+        <input type="text" id="apellido" name="apellido">
+    </form>
+
+</body>
+</html>
